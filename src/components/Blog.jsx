@@ -1,0 +1,37 @@
+import React, { useContext } from 'react';
+import { Link, useParams } from "react-router";
+import BlogContext from './BlogContext';
+const Blog = () => {
+    const { id } = useParams();
+    const { data } = useContext(BlogContext);
+    const obj = data.find(item => item.id == id);
+
+    if (!obj) return <p>Blog not found</p>;
+
+
+    return (
+        <div className='px-[10%]  py-[5%]  flex items-center justify-center'>
+            <div className='border-[#c6c1ba] border-2 w-[50%] shadow-md rounded-xl '>
+                <div className='rounded-top-xl  h-[50vh] rounded-b-0 overflow-hidden'>
+                    <img className='w-full rounded-xl' src={obj.image} alt={obj.slug} />
+                </div>
+                <div className='py-8 px-6 flex flex-col gap-y-4'> 
+                    <div className='flex items-center justify-between'>
+                    <p className='text-xl font-semibold'>{`Author : ${obj.author}`}</p>
+                    <p className='font-semibold'>{`Date : ${obj.date}`}</p>
+                </div>
+                <p className='text-2xl font-semibold'>{`${obj.title}`}</p>
+                <p className='font-semibold text-xl'>{`🏷️ Tags: ${String(obj.tags)}`}</p>
+                <p>{obj.long_description}</p>
+                </div>
+            </div>
+            <Link to='/'>
+            <div  className='fixed left-[5%] bottom-[10%] cursor-pointer px-2 py-5 rounded-full bg-black z-50 animate-slide-in'>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="50px" fill="#fff"><path d="M360-240 120-480l240-240 56 56-144 144h568v80H272l144 144-56 56Z"/></svg>
+            </div>
+            </Link>
+        </div>
+    );
+};
+
+export default Blog;
