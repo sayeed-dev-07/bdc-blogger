@@ -1,7 +1,7 @@
 import React from 'react';
 const Card = ({ obj, func }) => {
     return (
-        <div className="card bg-base-100 shadow-sm font-outfit">
+        <div className="card bg-[white] text-black shadow-sm font-outfit">
             <figure>
                 <img
                     src={obj.image}

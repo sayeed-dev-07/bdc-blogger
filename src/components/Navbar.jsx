@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 
 const Navbar = () => {
   return (
-    <div className='lg:px-[10%] px-[5%] w-full top-0 sticky bg-[#d8cfbc] flex items-center justify-between py-6 font-outfit z-50 shadow-xs'>
+    <div className='lg:px-[10%] px-[5%] w-full top-0 sticky bg-[#d8cfbc] flex items-center justify-between py-6 font-outfit z-50 shadow-xs text-black'>
       <div>
         <Link className='text-3xl sm:text-5xl font-semibold font-outfit' to='/'>BLOGERS</Link>
       </div>

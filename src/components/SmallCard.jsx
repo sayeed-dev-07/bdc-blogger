@@ -2,7 +2,7 @@ import React from 'react';
 
 const SmallCard = ({func, obj}) => {
     return (
-        <div className='flex items-start border rounded-md gap-3 text-start p-4 font-outfit bg-white'>
+        <div className='flex items-start border rounded-md gap-3 text-start p-4 font-outfit bg-white text-black'>
             <div className='w-[140px] border rounded-xs'>
                 <img className='w-full' src={obj.image} alt="" />
             </div>
