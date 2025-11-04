@@ -10,7 +10,7 @@ const Blog = () => {
 
 
     return (
-        <div className='lg:px-[10%] px-[5%] py-[5%]  flex items-center justify-center'>
+        <div className='lg:px-[10%] px-[5%] font-outfit py-[5%]  flex items-center justify-center'>
             <div className='border-[#c6c1ba] w-full border-2 lg:w-[60%] shadow-md rounded-xl '>
                 <div className='rounded-top-xl  md:h-[50vh] rounded-b-0 overflow-hidden'>
                     <img className='w-full rounded-xl' src={obj.image} alt={obj.slug} />
