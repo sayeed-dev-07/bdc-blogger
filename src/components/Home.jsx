@@ -17,7 +17,7 @@ const Home = () => {
   }
 
   return (
-    <div className="px-[10%] py-[5%] bg-[#fffcf8] flex  gap-x-12">
+    <div className="lg:px-[10%] px-[5%] py-[5%] bg-[#fffcf8] flex md:flex-row flex-col-reverse gap-y-12  gap-x-12">
       <div className='grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-x-8 gap-y-6'>
         {data.map((item) => (
         <Card key={item.id} obj={item} func={handleClick} />

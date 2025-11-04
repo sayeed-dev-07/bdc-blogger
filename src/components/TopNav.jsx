@@ -2,8 +2,8 @@ import React from 'react';
 
 const TopNav = () => {
     return (
-        <div className='flex py-2 bg-[#8b837a] font-outfit font-semibold px-[10%] items-center justify-between'>
-            <div className='flex items-center justify-center gap-7'>
+        <div className='flex py-2 bg-[#8b837a] font-outfit font-semibold px-[5%] lg:px-[10%] items-center justify-between'>
+            <div className='hidden sm:flex items-center justify-center gap-7'>
                 <div className='cursor-pointer'>
                     <img src="/facebook.svg" alt="" />
                 </div>

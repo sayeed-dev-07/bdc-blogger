@@ -10,18 +10,18 @@ const Blog = () => {
 
 
     return (
-        <div className='px-[10%]  py-[5%]  flex items-center justify-center'>
-            <div className='border-[#c6c1ba] border-2 w-[50%] shadow-md rounded-xl '>
-                <div className='rounded-top-xl  h-[50vh] rounded-b-0 overflow-hidden'>
+        <div className='lg:px-[10%] px-[5%] py-[5%]  flex items-center justify-center'>
+            <div className='border-[#c6c1ba] w-full border-2 lg:w-[60%] shadow-md rounded-xl '>
+                <div className='rounded-top-xl  md:h-[50vh] rounded-b-0 overflow-hidden'>
                     <img className='w-full rounded-xl' src={obj.image} alt={obj.slug} />
                 </div>
-                <div className='py-8 px-6 flex flex-col gap-y-4'> 
-                    <div className='flex items-center justify-between'>
+                <div className='py-8 px-3 md:px-6 flex flex-col gap-y-4 '> 
+                    <div className='flex items-center justify-between flex-wrap'>
                     <p className='text-xl font-semibold'>{`Author : ${obj.author}`}</p>
                     <p className='font-semibold'>{`Date : ${obj.date}`}</p>
                 </div>
                 <p className='text-2xl font-semibold'>{`${obj.title}`}</p>
-                <p className='font-semibold text-xl'>{`🏷️ Tags: ${String(obj.tags)}`}</p>
+                <p className='font-semibold text-xl wrap-break-word'>{`🏷️ Tags: ${String(obj.tags)}`}</p>
                 <p>{obj.long_description}</p>
                 </div>
             </div>

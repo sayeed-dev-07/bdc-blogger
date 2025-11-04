@@ -3,11 +3,11 @@ import { Link } from 'react-router';
 
 const Navbar = () => {
   return (
-    <div className='px-[10%] w-full top-0 sticky bg-[#d8cfbc] flex items-center justify-between py-6 font-outfit z-50 shadow-xs'>
+    <div className='lg:px-[10%] px-[5%] w-full top-0 sticky bg-[#d8cfbc] flex items-center justify-between py-6 font-outfit z-50 shadow-xs'>
       <div>
-        <Link className='text-5xl font-semibold font-outfit' to='/'>BLOGERS</Link>
+        <Link className='text-3xl sm:text-5xl font-semibold font-outfit' to='/'>BLOGERS</Link>
       </div>
-      <div className='flex items-center justify-center gap-12'>
+      <div className='lg:flex hidden items-center justify-center gap-12'>
         <div className='flex font-semibold text-xl items-center justify-center gap-x-4'>
           <Link to='/'>
             <div className='group cursor-pointer'>
@@ -33,10 +33,11 @@ const Navbar = () => {
           </div>
 
         </div>
-        <div>
-          <button className='capitalize px-7 py-3 bg-black text-xl border-black rounded-md text-white cursor-pointer border hover:bg-transparent hover:text-black transition-all duration-200'>join now</button>
-        </div>
+        
       </div>
+      <div>
+          <button className='capitalize sm:px-7 sm:py-3 py-2 px-5 bg-black text-xl border-black rounded-md text-white cursor-pointer border hover:bg-transparent hover:text-black transition-all duration-200'>join now</button>
+        </div>
     </div>
   )
 };

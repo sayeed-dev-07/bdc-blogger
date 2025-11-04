@@ -20,7 +20,7 @@ const Sidebar = ({ handleClick }) => {
     }
 
     return (
-        <div className='p-4 w-[400px] rounded-md border-slate-500  bg-[#8c8a7dd4] border-[0.1rem]'>
+        <div className='p-4 md:w-[350px] w-full lg:w-[400px] rounded-md border-slate-500  bg-[#8c8a7dd4] border-[0.1rem]'>
             <div className='my-5'>
                 <Button func={() => setCategories(data)} obj={{ id: "all", name: "All" }} />
                 {catg.map(item => (
